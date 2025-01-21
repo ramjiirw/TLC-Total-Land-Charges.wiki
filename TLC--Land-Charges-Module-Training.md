@@ -11,3 +11,15 @@ Please ensure to action what is required in the form, including <u>the section(s
 ## TLC Training 2 Day Course Profile
 
 ![image](https://github.com/user-attachments/assets/43061f02-83c8-4256-a038-544043641409)
+
+### User logins for TLC Train
+
+Ensure that all attendees can access TLC train and login to TLC train  <br><br>
+
+Username: administrator  <br>
+Password: tlc  <br><br>
+
+Username: t1  <br>
+Password: tlc
+
+
