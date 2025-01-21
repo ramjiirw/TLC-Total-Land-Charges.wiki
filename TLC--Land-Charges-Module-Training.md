@@ -1,6 +1,6 @@
 ### TLC Training Environment
 
-<br>  **Idox highly recommend the use of <u>two screens</u> during the training**  <br><br>
+<br>  **Idox highly recommend the use of <u>two screens</u> during the training**  <br>
 
 Please ensure to action what is required in the form, including <u>the section(s) in yellow</u>  <br><br>
 
