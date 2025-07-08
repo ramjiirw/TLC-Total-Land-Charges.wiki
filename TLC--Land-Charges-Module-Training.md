@@ -26,6 +26,6 @@ Username: administrator  <br>
 Password: tlc  <br><br>
 
 Username: t1  <br>
-Password: tlc
+Password: t1
 
 (t1 - t8)
