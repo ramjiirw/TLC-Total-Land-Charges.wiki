@@ -5,7 +5,7 @@
 Please ensure to action what is required in the form, including <u>the section(s) in yellow</u>  <br><br>
 
 ***
-As you will see below, if your TLC Test environment is not currently pointing to TLC Train, <b>you will need to contact the Idox Helpdesk to request the change well in advance of the training.</b>
+As you will see below, if your TLC Test environment is not currently pointing to TLC Train, <b>you will need to contact the Idox Helpdesk to request the switch well in advance of the training.</b>
 ***
 
 
