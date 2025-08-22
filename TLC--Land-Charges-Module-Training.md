@@ -5,7 +5,16 @@
 Please ensure to action what is required in the form, including <u>the section(s) in yellow</u>  <br><br>
 
 ***
-As you will see below, if your TLC Test environment is not currently pointing to TLC Train, <strong>you will need to contact the Idox Helpdesk to request the switch well in advance of the training.</strong> Please also ensure that your Idox PM and Idox trainer are kept informed of your progress.
+As you will see below, if your TLC Test environment is not currently pointing to TLC Train, <strong>you will need to log a call with the Idox Helpdesk to request the switch well in advance of the training.</strong> Please also ensure that your Idox PM and Idox trainer are kept informed of your progress.  <br><br>
+
+In your request when you log the ticket with the helpdesk, please include the following: <br>
+
+•	Authority name  <br>
+•	Request for IDOX Tech team to re-point TLC TEST to TLC TRAIN for the purpose of pending TLC Module Training  <br>
+•	Provide the dates of training  <br>
+•	Provide the Idox Consultant's name carrying out the training  <br>
+•	Provide the Idox Project Manager's name <br>
+
 ***
 
 
@@ -25,7 +34,9 @@ As you will see below, if your TLC Test environment is not currently pointing to
 
 ### User logins for TLC Train
 
-Ensure that all attendees can access TLC train and login to TLC train  <br><br>
+Ensure that all attendees can access TLC train and login to TLC train  <br>
+
+[The credentials below are for <u>TLC Train only</u> - they will not work in TLC Test]  <br><br>
 
 Username: administrator  <br>
 Password: tlc  <br><br>
