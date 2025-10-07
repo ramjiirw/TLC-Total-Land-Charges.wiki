@@ -11,7 +11,7 @@ Ensure that the **TLC train** or **TLC test** set up instructions below are comp
 ![TLC Remote Form 01](https://github.com/user-attachments/assets/874cfa3e-930a-4832-9eff-8dd8d5e8525e)  
 ![TLC Remote Form 02](https://github.com/user-attachments/assets/290cbfa1-e685-4835-9558-6be40c26f543) <br><br>
 ![TLC Remote Form 03](https://github.com/user-attachments/assets/594412fe-e339-4c11-8e0b-1fef55c8f0d1)  <br><br>
-![TLC Remote Form 04](https://github.com/user-attachments/assets/a758a7dd-c1e0-4ad7-bc08-471d1d45a64c)
+![TLC Remote Form 04](https://github.com/user-attachments/assets/80e85547-ee19-45e4-939f-5403105af853)
 ![TLC Remote Form 05](https://github.com/user-attachments/assets/1a16114c-ed77-4bdb-9d2e-43461ed3faac)  <br><br>
 
 
