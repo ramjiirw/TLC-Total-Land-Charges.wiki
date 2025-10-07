@@ -4,7 +4,7 @@
 
 ***
 
-Ensure that the TLC train or TLC test set up instructions below are completed **well in advance of the TLC training**.
+Ensure that the **TLC train** or **TLC test** set up instructions below are completed **well in advance of the TLC training**.
 
 ***
 
