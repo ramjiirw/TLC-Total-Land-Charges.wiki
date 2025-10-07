@@ -1,31 +1,18 @@
 ## TLC Training Environment
 
-**Idox highly recommend the use of <u>two screens</u> during the training**  <br>
-
-Please ensure to action what is required in the form, including <u>the section(s) in yellow</u>  <br><br>
-
-***
-As you will see below, if your TLC Test environment is not currently pointing to TLC Train, <strong>you will need to log a call with the Idox Helpdesk to request the switch well in advance of the training.</strong> Please also ensure that your Idox PM and Idox trainer are kept informed of your progress.  <br><br>
-
-In your request when you log the ticket with the helpdesk, please include the following: <br>
-
-•	Authority name  <br>
-•	Request for IDOX Tech team to re-point TLC TEST to TLC TRAIN for the purpose of pending TLC Module Training  <br>
-•	Provide the dates of training  <br>
-•	Provide the Idox Consultant's name carrying out the training  <br>
-•	Provide the Idox Project Manager's name <br>
+**Idox highly recommend the use of <u>two screens</u> during the training**  <br><br>
 
 ***
 
+Ensure that the TLC train or TLC test set up instructions below are completed **well in advance of the TLC training**.
 
-![image](https://github.com/user-attachments/assets/da76e445-b752-4f6b-8971-97812a500820)
-![image](https://github.com/user-attachments/assets/24cc5cf1-e729-4c21-932d-a2133d9ef42e)
-![image](https://github.com/user-attachments/assets/21c983ae-3a1d-4c14-9bc1-8826a6c0d34d)
+***
 
-![image](https://github.com/user-attachments/assets/3db9c120-78ce-4e96-b981-dbe1f215edaf)
-
-
-
+![TLC Remote Form 01](https://github.com/user-attachments/assets/874cfa3e-930a-4832-9eff-8dd8d5e8525e)  
+![TLC Remote Form 02](https://github.com/user-attachments/assets/290cbfa1-e685-4835-9558-6be40c26f543) <br><br>
+![TLC Remote Form 03](https://github.com/user-attachments/assets/594412fe-e339-4c11-8e0b-1fef55c8f0d1)  <br><br>
+![TLC Remote Form 04](https://github.com/user-attachments/assets/a758a7dd-c1e0-4ad7-bc08-471d1d45a64c)
+![TLC Remote Form 05](https://github.com/user-attachments/assets/1a16114c-ed77-4bdb-9d2e-43461ed3faac)  <br><br>
 
 
 ## TLC Training 2 Day Course Profile
